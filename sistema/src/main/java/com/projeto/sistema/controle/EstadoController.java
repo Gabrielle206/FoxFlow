@@ -60,6 +60,7 @@ public class EstadoController {
     @PostMapping("/salvarEstado")
     public ModelAndView salvar(@Valid Estado estado, BindingResult result, RedirectAttributes attributes) {
         if(result.hasErrors()) {
+            System.out.println(result.getAllErrors());
             ModelAndView mv = cadastrar(estado);
             mv.addObject("erro", "O preenchimento dos campos é obrigatório!");
             return mv;
