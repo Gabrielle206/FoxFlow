@@ -65,15 +65,58 @@ Projeto desenvolvido como parte da minha formação em **Ciência da Computaçã
 
 ## ✦ Como executar
 
-1. Clone o repositório e entre na pasta do projeto.
-2. Crie um banco chamado `foxflow` no PostgreSQL.
-3. Configure a conexão no arquivo `src/main/resources/application.properties`.
-4. Defina a senha do banco na variável de ambiente `DB_PASSWORD`.
-5. Execute a aplicação e acesse `http://localhost:8080/adm`.
+1. **Clone o repositório**
 
-```bash
-./mvnw spring-boot:run
-```
+   ```bash
+   git clone https://github.com/Gabrielle206/NOME-DO-REPOSITORIO.git
+   ```
+
+2. **Entre na pasta do projeto**
+
+   ```bash
+   cd NOME-DO-REPOSITORIO
+   ```
+
+3. **Crie o banco de dados** no pgAdmin ou no `psql`
+
+   ```sql
+   CREATE DATABASE foxflow;
+   ```
+
+4. **Configure a conexão** em `src/main/resources/application.properties`
+
+   ```properties
+   spring.datasource.url=jdbc:postgresql://localhost:5432/foxflow
+   spring.datasource.username=postgres
+   spring.datasource.password=${DB_PASSWORD}
+   spring.jpa.hibernate.ddl-auto=update
+   ```
+
+5. **Informe a senha do banco** pela variável de ambiente
+
+   ```bash
+   # Linux ou macOS
+   export DB_PASSWORD="sua_senha"
+
+   # Windows (PowerShell)
+   $env:DB_PASSWORD="sua_senha"
+   ```
+
+6. **Execute a aplicação** no mesmo terminal
+
+   ```bash
+   # Linux ou macOS
+   ./mvnw spring-boot:run
+
+   # Windows (PowerShell)
+   .\mvnw.cmd spring-boot:run
+   ```
+
+7. **Acesse no navegador**
+
+   - Página principal: `http://localhost:8080/adm`
+   - Cadastro de produtos: `http://localhost:8080/cadastroEstado`
+   - Lista de produtos: `http://localhost:8080/listarEstado`
 
 > **Observação:** é necessário ter JDK 17 ou superior, PostgreSQL e Git instalados. No código, os produtos ainda usam o nome `Estado`, herdado da primeira versão.
 
