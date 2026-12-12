@@ -49,9 +49,9 @@ public class EstadoController {
         Optional<Estado> estado = estadoRepositorio.findById(id);
         if(estado.isPresent()) {
             estadoRepositorio.delete(estado.get());
-            attributes.addFlashAttribute("sucesso", "Estado removido com sucesso!");
+            attributes.addFlashAttribute("sucesso", "Produto removido com sucesso!");
         } else {
-            attributes.addFlashAttribute("erro", "Estado não encontrado!");
+            attributes.addFlashAttribute("erro", "Produto não encontrado!");
         }
         // Redireciona para a listagem (agora o flashAttribute funciona!)
         return new ModelAndView("redirect:/listarEstado");
@@ -67,7 +67,7 @@ public class EstadoController {
         }
 
         estadoRepositorio.saveAndFlush(estado);
-        attributes.addFlashAttribute("sucesso", "Estado salvo com sucesso!");
+        attributes.addFlashAttribute("sucesso", "Produto salvo com sucesso!");
 
         // Redireciona de volta para o cadastro limpo (ou para a lista)
         return new ModelAndView("redirect:/cadastroEstado");
