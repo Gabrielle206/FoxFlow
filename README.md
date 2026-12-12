@@ -68,13 +68,13 @@ Projeto desenvolvido como parte da minha formação em **Ciência da Computaçã
 1. **Clone o repositório**
 
    ```bash
-   git clone https://github.com/Gabrielle206/NOME-DO-REPOSITORIO.git
+   git clone https://github.com/Gabrielle206/FoxFlow.git
    ```
 
 2. **Entre na pasta do projeto**
 
    ```bash
-   cd NOME-DO-REPOSITORIO
+   cd FoxFlow
    ```
 
 3. **Crie o banco de dados** no pgAdmin ou no `psql`
