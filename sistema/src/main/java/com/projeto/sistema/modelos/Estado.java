@@ -17,8 +17,10 @@ public class Estado implements Serializable {
     private Long id;
 
     @NotBlank(message = "O nome é obrigatório")
+    @Size(max = 100)
     private String nome;
 
+    @Size(max = 200)
     private String descricao; // opcional
 
     private String categoria;
