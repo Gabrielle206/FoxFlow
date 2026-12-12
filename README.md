@@ -13,6 +13,7 @@
 <br/>
 
 ![Status](https://img.shields.io/badge/status-em_desenvolvimento-2563EB?style=flat-square&labelColor=0D1117)
+<br/>
 ![Categoria](https://img.shields.io/badge/categoria-projeto_acad%C3%AAmico-1E3A8A?style=flat-square&labelColor=0D1117)
 
 </div>
