@@ -1,5 +1,19 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
+<style>
+    /* barra de navegação */
+    .bg-petflow {
+        background-color: #134E4A;
+    }
+
+    /* títulos do menu lateral (Funcionalidades, Cadastros, Registros) */
+    .list-group-item.bg-dark {
+        background-color: #134E4A !important;
+        border-color: #134E4A;
+    }
+</style>
+
 <head>
     <!-- Meta tags Obrigatórias -->
     <meta charset="utf-8">
@@ -18,11 +32,11 @@
 <body>
 
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxkSFHI1crKhMbo_giG8iW3Y7dzQDVKgw1ydb8FDYA5w&s=10" alt="" width="30" height="24" class="d-inline-block align-text-top">
+<nav class="navbar navbar-expand-lg navbar-dark bg-petflow">
+    <img th:src="@{/img/petflow-logo.png}" alt="PetFlow" width="48" height="48">
 
     <div class="container-fluid">
-        <a class="navbar-brand" href="#">FoxFlow</a>
+        <a class="navbar-brand" href="#">PetFlow</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#conteudoNavbarSuportado" aria-controls="conteudoNavbarSuportado" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
@@ -92,7 +106,7 @@
     </table>
 
     <a href="/adm" class="btn btn-danger">Voltar</a>
-    <a th:href="@{/cadastroEstado}" class="btn btn-dark">
+    <a th:href="@{/cadastroEstado}" class="btn btn-petflow">
         <i class="fa-solid fa-plus"></i> Novo produto
     </a>
 

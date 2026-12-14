@@ -1,5 +1,19 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
+<style>
+    /* barra de navegação */
+    .bg-petflow {
+        background-color: #134E4A;
+    }
+
+    /* títulos do menu lateral (Funcionalidades, Cadastros, Registros) */
+    .list-group-item.bg-dark {
+        background-color: #134E4A !important;
+        border-color: #134E4A;
+    }
+</style>
+
 <head>
     <!-- Meta tags Obrigatórias -->
     <meta charset="utf-8">
@@ -8,7 +22,7 @@
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
 
-    <title>FoxFlow</title>
+    <title>PetFlow</title>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -17,11 +31,11 @@
 
 <div class="container-fluid">
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxkSFHI1crKhMbo_giG8iW3Y7dzQDVKgw1ydb8FDYA5w&s=10" alt="" width="30" height="24" class="d-inline-block align-text-top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-petflow">
+    <img th:src="@{/img/petflow-logo.png}" alt="PetFlow" width="48" height="48">
 
         <div class="container-fluid">
-            <a class="navbar-brand" href="#">FoxFlow</a>
+            <a class="navbar-brand" href="#">PetFlow</a>
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#conteudoNavbarSuportado" aria-controls="conteudoNavbarSuportado" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
