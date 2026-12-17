@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
+import org.springframework.format.annotation.DateTimeFormat;
 
 import java.time.LocalDate;
 
@@ -24,6 +25,7 @@ public class Funcionario {
     private String nome;
 
     @NotNull(message = "A data de nascimento é obrigatória")
+    @DateTimeFormat(iso = DateTimeFormat.ISO.DATE)
     private LocalDate DN;
 
     public Funcionario() {

@@ -12,7 +12,7 @@ import java.time.LocalDate;
 @Table(name = "recepcionista")
 public class Recepcionista extends Funcionario{
 
-    @NotBlank(message = "O CRMV é obrigatório")
+    @NotBlank(message = "O id é obrigatório")
     @Column(length = 11, unique = true, nullable = false)
     private String id;
 
